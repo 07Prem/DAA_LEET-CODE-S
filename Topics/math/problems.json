@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T18:44:35.009Z",
+  "updatedAt": "2026-11-28T18:45:40.886Z",
   "problems": [
     {
       "frontendId": "70",
@@ -184,6 +184,26 @@
           "path": "1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.cpp",
           "sha": "6a676648acf3a4ff304bf8a7f950a515b6935519",
           "lastSyncedAt": "2026-11-28T18:41:34.105Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2160",
+      "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+      "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+      "problemName": "2160-minimum-sum-of-four-digit-number-after-splitting-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "folderPath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "readmePath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2160-minimum-sum-of-four-digit-number-after-splitting-digits.cpp",
+          "path": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/2160-minimum-sum-of-four-digit-number-after-splitting-digits.cpp",
+          "sha": "615ea0d695aa527a0a8f1e3bf94df9f04f89fafa",
+          "lastSyncedAt": "2026-11-28T18:45:40.886Z"
         }
       ]
     },
