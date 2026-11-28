@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T18:44:21.304Z",
+  "updatedAt": "2026-11-28T18:44:27.718Z",
   "problems": [
     {
       "frontendId": "70",
@@ -204,6 +204,26 @@
           "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
           "sha": "bf5b082596bebfa032c5a94a6388aba6095da130",
           "lastSyncedAt": "2026-11-28T18:41:38.578Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2578",
+      "title": "Split With Minimum Sum",
+      "slug": "split-with-minimum-sum",
+      "problemName": "2578-split-with-minimum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-with-minimum-sum/",
+      "folderPath": "2578-split-with-minimum-sum/",
+      "readmePath": "2578-split-with-minimum-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2578-split-with-minimum-sum.cpp",
+          "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.cpp",
+          "sha": "344b15ee0ccbbd832b85acd94473fdb7cb6bc111",
+          "lastSyncedAt": "2026-11-28T18:44:27.718Z"
         }
       ]
     },
