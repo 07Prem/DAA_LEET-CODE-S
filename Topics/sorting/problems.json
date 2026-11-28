@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:50:51.017Z",
+  "updatedAt": "2026-11-28T18:51:08.598Z",
   "problems": [
     {
       "frontendId": "455",
@@ -124,6 +124,26 @@
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "fe49729436bfd19899c167f040f2e2b4f4f5481a",
           "lastSyncedAt": "2026-11-28T18:46:49.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1985",
+      "title": "Find the Kth Largest Integer in the Array",
+      "slug": "find-the-kth-largest-integer-in-the-array",
+      "problemName": "1985-find-the-kth-largest-integer-in-the-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/",
+      "folderPath": "1985-find-the-kth-largest-integer-in-the-array/",
+      "readmePath": "1985-find-the-kth-largest-integer-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1985-find-the-kth-largest-integer-in-the-array.cpp",
+          "path": "1985-find-the-kth-largest-integer-in-the-array/1985-find-the-kth-largest-integer-in-the-array.cpp",
+          "sha": "25726c05c6bdf21ce54b92ece00b63f1b1812c13",
+          "lastSyncedAt": "2026-11-28T18:51:08.598Z"
         }
       ]
     },
