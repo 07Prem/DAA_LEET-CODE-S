@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:44:27.718Z",
+  "updatedAt": "2026-11-28T18:44:41.259Z",
   "problems": [
+    {
+      "frontendId": "2389",
+      "title": "Longest Subsequence With Limited Sum",
+      "slug": "longest-subsequence-with-limited-sum",
+      "problemName": "2389-longest-subsequence-with-limited-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/",
+      "folderPath": "2389-longest-subsequence-with-limited-sum/",
+      "readmePath": "2389-longest-subsequence-with-limited-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2389-longest-subsequence-with-limited-sum.cpp",
+          "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.cpp",
+          "sha": "fdfb789c5d29c2c2eb3689a6fa1f535ddba395f0",
+          "lastSyncedAt": "2026-11-28T18:44:41.259Z"
+        }
+      ]
+    },
     {
       "frontendId": "2578",
       "title": "Split With Minimum Sum",
