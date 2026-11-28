@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T18:41:02.452Z",
+  "updatedAt": "2026-11-28T18:41:10.169Z",
   "problems": [
     {
       "frontendId": "70",
@@ -44,6 +44,26 @@
           "path": "0189-rotate-array/0189-rotate-array.cpp",
           "sha": "5bbaa5715316c69d40951394648f6443355203e2",
           "lastSyncedAt": "2026-11-28T18:41:02.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0342-power-of-four.cpp",
+          "path": "0342-power-of-four/0342-power-of-four.cpp",
+          "sha": "3a82362eb15e7031a6cfde7db54b16cd0355a1aa",
+          "lastSyncedAt": "2026-11-28T18:41:10.169Z"
         }
       ]
     },
