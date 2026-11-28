@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-28T18:42:57.957Z",
+  "updatedAt": "2026-11-28T18:43:06.679Z",
   "problems": [
+    {
+      "frontendId": "3216",
+      "title": "Lexicographically Smallest String After a Swap",
+      "slug": "lexicographically-smallest-string-after-a-swap",
+      "problemName": "3216-lexicographically-smallest-string-after-a-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/",
+      "folderPath": "3216-lexicographically-smallest-string-after-a-swap/",
+      "readmePath": "3216-lexicographically-smallest-string-after-a-swap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3216-lexicographically-smallest-string-after-a-swap.cpp",
+          "path": "3216-lexicographically-smallest-string-after-a-swap/3216-lexicographically-smallest-string-after-a-swap.cpp",
+          "sha": "6ad40a990c75175dfd79c7435db0b600a2d626da",
+          "lastSyncedAt": "2026-11-28T18:43:06.679Z"
+        }
+      ]
+    },
     {
       "frontendId": "3402",
       "title": "Minimum Operations to Make Columns Strictly Increasing",
