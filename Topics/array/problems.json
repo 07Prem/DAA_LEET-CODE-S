@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T18:53:59.455Z",
+  "updatedAt": "2026-11-28T18:54:36.855Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "57b8ce41cb8501b29dd3d83d0fe92136529ce983",
           "lastSyncedAt": "2026-11-28T18:40:55.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0347-top-k-frequent-elements.cpp",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
+          "sha": "bf3bc36fd7f773d2423bfc9ee31c5015f0035cde",
+          "lastSyncedAt": "2026-11-28T18:54:36.855Z"
         }
       ]
     },
