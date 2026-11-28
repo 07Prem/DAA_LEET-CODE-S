@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-28T18:39:44.787Z",
+  "updatedAt": "2026-11-28T18:41:10.169Z",
   "problems": [
     {
       "frontendId": "338",
@@ -24,6 +24,26 @@
           "path": "0338-counting-bits/0338-counting-bits.cpp",
           "sha": "063ce0e820de95e9825ac798eadc7f4940108b22",
           "lastSyncedAt": "2026-11-28T18:39:44.787Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0342-power-of-four.cpp",
+          "path": "0342-power-of-four/0342-power-of-four.cpp",
+          "sha": "3a82362eb15e7031a6cfde7db54b16cd0355a1aa",
+          "lastSyncedAt": "2026-11-28T18:41:10.169Z"
         }
       ]
     },
