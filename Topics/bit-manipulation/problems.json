@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-28T18:51:21.697Z",
+  "updatedAt": "2026-11-28T18:51:34.719Z",
   "problems": [
     {
       "frontendId": "136",
@@ -104,6 +104,26 @@
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "sha": "bfa38addb1cd38aa04e2c78a1d19efbea3d137fe",
           "lastSyncedAt": "2026-11-28T18:41:46.303Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1738",
+      "title": "Find Kth Largest XOR Coordinate Value",
+      "slug": "find-kth-largest-xor-coordinate-value",
+      "problemName": "1738-find-kth-largest-xor-coordinate-value",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/",
+      "folderPath": "1738-find-kth-largest-xor-coordinate-value/",
+      "readmePath": "1738-find-kth-largest-xor-coordinate-value/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1738-find-kth-largest-xor-coordinate-value.cpp",
+          "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.cpp",
+          "sha": "7caf36bd46664cfb19e1f1363f31172a36e33b64",
+          "lastSyncedAt": "2026-11-28T18:51:34.719Z"
         }
       ]
     },
