@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T18:46:57.235Z",
+  "updatedAt": "2026-11-28T18:47:21.105Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp",
           "sha": "dbeda154c526bebda7762e8868d038a9fb7e25e0",
           "lastSyncedAt": "2026-11-28T18:39:28.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1217",
+      "title": "Minimum Cost to Move Chips to The Same Position",
+      "slug": "minimum-cost-to-move-chips-to-the-same-position",
+      "problemName": "1217-minimum-cost-to-move-chips-to-the-same-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/",
+      "folderPath": "1217-minimum-cost-to-move-chips-to-the-same-position/",
+      "readmePath": "1217-minimum-cost-to-move-chips-to-the-same-position/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1217-minimum-cost-to-move-chips-to-the-same-position.cpp",
+          "path": "1217-minimum-cost-to-move-chips-to-the-same-position/1217-minimum-cost-to-move-chips-to-the-same-position.cpp",
+          "sha": "6c4a3bb879dfa46240d09d3e4d5f0a728f52275f",
+          "lastSyncedAt": "2026-11-28T18:47:21.105Z"
         }
       ]
     },
