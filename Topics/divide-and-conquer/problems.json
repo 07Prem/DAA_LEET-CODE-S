@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-28T18:52:41.188Z",
+  "updatedAt": "2026-11-28T18:52:56.153Z",
   "problems": [
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0912-sort-an-array.cpp",
+          "path": "0912-sort-an-array/0912-sort-an-array.cpp",
+          "sha": "76fb9b5d72dfe3f91867e9702b021d8de071b2e7",
+          "lastSyncedAt": "2026-11-28T18:52:56.153Z"
+        }
+      ]
+    },
     {
       "frontendId": "918",
       "title": "Maximum Sum Circular Subarray",
