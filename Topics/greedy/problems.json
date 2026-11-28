@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-28T18:45:00.449Z",
+  "updatedAt": "2026-11-28T18:45:16.666Z",
   "problems": [
+    {
+      "frontendId": "2335",
+      "title": "Minimum Amount of Time to Fill Cups",
+      "slug": "minimum-amount-of-time-to-fill-cups",
+      "problemName": "2335-minimum-amount-of-time-to-fill-cups",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/",
+      "folderPath": "2335-minimum-amount-of-time-to-fill-cups/",
+      "readmePath": "2335-minimum-amount-of-time-to-fill-cups/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "sha": "a4baee8d5129e526eeb8013fa06426f56bf155ff",
+          "lastSyncedAt": "2026-11-28T18:45:16.666Z"
+        }
+      ]
+    },
     {
       "frontendId": "2357",
       "title": "Make Array Zero by Subtracting Equal Amounts",
