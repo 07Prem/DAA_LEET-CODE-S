@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T18:38:38.530Z",
+  "updatedAt": "2026-11-28T18:38:51.323Z",
   "problems": [
+    {
+      "frontendId": "1668",
+      "title": "Maximum Repeating Substring",
+      "slug": "maximum-repeating-substring",
+      "problemName": "1668-maximum-repeating-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-repeating-substring/",
+      "folderPath": "1668-maximum-repeating-substring/",
+      "readmePath": "1668-maximum-repeating-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1668-maximum-repeating-substring.cpp",
+          "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.cpp",
+          "sha": "7b13dc9b22d238370b37b9aa341411bde76e72f4",
+          "lastSyncedAt": "2026-11-28T18:38:51.323Z"
+        }
+      ]
+    },
     {
       "frontendId": "3954",
       "title": "Sum of Compatible Numbers in Range I",
