@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T18:48:55.570Z",
+  "updatedAt": "2026-11-28T18:49:39.118Z",
   "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "0001-two-sum/",
+      "readmePath": "0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0001-two-sum.cpp",
+          "path": "0001-two-sum/0001-two-sum.cpp",
+          "sha": "0f8a1f9234a23730e5eedb72c2e534430283e54a",
+          "lastSyncedAt": "2026-11-28T18:49:39.118Z"
+        }
+      ]
+    },
     {
       "frontendId": "409",
       "title": "Longest Palindrome",
