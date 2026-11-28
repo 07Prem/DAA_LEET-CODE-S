@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T18:44:15.360Z",
+  "updatedAt": "2026-11-28T18:44:21.304Z",
   "problems": [
     {
       "frontendId": "70",
@@ -204,6 +204,26 @@
           "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
           "sha": "bf5b082596bebfa032c5a94a6388aba6095da130",
           "lastSyncedAt": "2026-11-28T18:41:38.578Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2591",
+      "title": "Distribute Money to Maximum Children",
+      "slug": "distribute-money-to-maximum-children",
+      "problemName": "2591-distribute-money-to-maximum-children",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-money-to-maximum-children/",
+      "folderPath": "2591-distribute-money-to-maximum-children/",
+      "readmePath": "2591-distribute-money-to-maximum-children/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2591-distribute-money-to-maximum-children.cpp",
+          "path": "2591-distribute-money-to-maximum-children/2591-distribute-money-to-maximum-children.cpp",
+          "sha": "957e79dd478e8540864fcbbf58cc6b29b526f7ac",
+          "lastSyncedAt": "2026-11-28T18:44:21.304Z"
         }
       ]
     },
