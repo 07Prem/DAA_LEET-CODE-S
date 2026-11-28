@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:45:48.263Z",
+  "updatedAt": "2026-11-28T18:46:03.659Z",
   "problems": [
+    {
+      "frontendId": "2037",
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "slug": "minimum-number-of-moves-to-seat-everyone",
+      "problemName": "2037-minimum-number-of-moves-to-seat-everyone",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/",
+      "folderPath": "2037-minimum-number-of-moves-to-seat-everyone/",
+      "readmePath": "2037-minimum-number-of-moves-to-seat-everyone/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "sha": "17343c4b2d1ef62d8e86c57a0efb73b88ed8a283",
+          "lastSyncedAt": "2026-11-28T18:46:03.659Z"
+        }
+      ]
+    },
     {
       "frontendId": "2144",
       "title": "Minimum Cost of Buying Candies With Discount",
