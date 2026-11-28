@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T18:49:11.095Z",
+  "updatedAt": "2026-11-28T18:49:28.322Z",
   "problems": [
     {
       "frontendId": "26",
@@ -224,6 +224,26 @@
           "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.cpp",
           "sha": "4301bdf204eabfce7a54aca21c099a5ef77b5968",
           "lastSyncedAt": "2026-11-28T18:43:54.944Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3302",
+      "title": "Find the Lexicographically Smallest Valid Sequence",
+      "slug": "find-the-lexicographically-smallest-valid-sequence",
+      "problemName": "3302-find-the-lexicographically-smallest-valid-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/",
+      "folderPath": "3302-find-the-lexicographically-smallest-valid-sequence/",
+      "readmePath": "3302-find-the-lexicographically-smallest-valid-sequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3302-find-the-lexicographically-smallest-valid-sequence.cpp",
+          "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.cpp",
+          "sha": "525f4fb6894cfe07da2d34a6fa634a373f00e29b",
+          "lastSyncedAt": "2026-11-28T18:49:28.322Z"
         }
       ]
     },
