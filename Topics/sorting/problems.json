@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:42:24.568Z",
+  "updatedAt": "2026-11-28T18:42:37.241Z",
   "problems": [
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "sha": "ca5314ce211e4cbe4ea2621471bd37dafd3a10cc",
+          "lastSyncedAt": "2026-11-28T18:42:37.241Z"
+        }
+      ]
+    },
     {
       "frontendId": "3633",
       "title": "Earliest Finish Time for Land and Water Rides I",
