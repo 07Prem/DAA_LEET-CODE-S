@@ -5,8 +5,28 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-11-28T18:49:46.898Z",
+  "updatedAt": "2026-11-28T18:50:51.017Z",
   "problems": [
+    {
+      "frontendId": "2343",
+      "title": "Query Kth Smallest Trimmed Number",
+      "slug": "query-kth-smallest-trimmed-number",
+      "problemName": "2343-query-kth-smallest-trimmed-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/query-kth-smallest-trimmed-number/",
+      "folderPath": "2343-query-kth-smallest-trimmed-number/",
+      "readmePath": "2343-query-kth-smallest-trimmed-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2343-query-kth-smallest-trimmed-number.cpp",
+          "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.cpp",
+          "sha": "c5e93ab8cdae8557f1d29a20d3a8d63c3338b89b",
+          "lastSyncedAt": "2026-11-28T18:50:51.017Z"
+        }
+      ]
+    },
     {
       "frontendId": "3759",
       "title": "Count Elements With at Least K Greater Values",
