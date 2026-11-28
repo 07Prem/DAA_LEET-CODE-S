@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T18:39:12.890Z",
+  "updatedAt": "2026-11-28T18:39:28.187Z",
   "problems": [
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "0746-min-cost-climbing-stairs/",
+      "readmePath": "0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0746-min-cost-climbing-stairs.cpp",
+          "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp",
+          "sha": "dbeda154c526bebda7762e8868d038a9fb7e25e0",
+          "lastSyncedAt": "2026-11-28T18:39:28.187Z"
+        }
+      ]
+    },
     {
       "frontendId": "1025",
       "title": "Divisor Game",
