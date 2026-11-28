@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:43:39.668Z",
+  "updatedAt": "2026-11-28T18:43:54.944Z",
   "problems": [
     {
       "frontendId": "125",
@@ -144,6 +144,26 @@
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.cpp",
           "sha": "7b13dc9b22d238370b37b9aa341411bde76e72f4",
           "lastSyncedAt": "2026-11-28T18:38:51.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2697",
+      "title": "Lexicographically Smallest Palindrome",
+      "slug": "lexicographically-smallest-palindrome",
+      "problemName": "2697-lexicographically-smallest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-palindrome/",
+      "folderPath": "2697-lexicographically-smallest-palindrome/",
+      "readmePath": "2697-lexicographically-smallest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2697-lexicographically-smallest-palindrome.cpp",
+          "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.cpp",
+          "sha": "4301bdf204eabfce7a54aca21c099a5ef77b5968",
+          "lastSyncedAt": "2026-11-28T18:43:54.944Z"
         }
       ]
     },
