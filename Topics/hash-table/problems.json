@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T18:42:37.241Z",
+  "updatedAt": "2026-11-28T18:42:49.946Z",
   "problems": [
+    {
+      "frontendId": "3487",
+      "title": "Maximum Unique Subarray Sum After Deletion",
+      "slug": "maximum-unique-subarray-sum-after-deletion",
+      "problemName": "3487-maximum-unique-subarray-sum-after-deletion",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/",
+      "folderPath": "3487-maximum-unique-subarray-sum-after-deletion/",
+      "readmePath": "3487-maximum-unique-subarray-sum-after-deletion/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3487-maximum-unique-subarray-sum-after-deletion.cpp",
+          "path": "3487-maximum-unique-subarray-sum-after-deletion/3487-maximum-unique-subarray-sum-after-deletion.cpp",
+          "sha": "3270a739c0777846d7eef53edb46b9fb725f567f",
+          "lastSyncedAt": "2026-11-28T18:42:49.946Z"
+        }
+      ]
+    },
     {
       "frontendId": "3545",
       "title": "Minimum Deletions for At Most K Distinct Characters",
