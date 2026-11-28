@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:46:15.358Z",
+  "updatedAt": "2026-11-28T18:46:21.856Z",
   "problems": [
     {
       "frontendId": "125",
@@ -144,6 +144,26 @@
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.cpp",
           "sha": "7b13dc9b22d238370b37b9aa341411bde76e72f4",
           "lastSyncedAt": "2026-11-28T18:38:51.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1974",
+      "title": "Minimum Time to Type Word Using Special Typewriter",
+      "slug": "minimum-time-to-type-word-using-special-typewriter",
+      "problemName": "1974-minimum-time-to-type-word-using-special-typewriter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/",
+      "folderPath": "1974-minimum-time-to-type-word-using-special-typewriter/",
+      "readmePath": "1974-minimum-time-to-type-word-using-special-typewriter/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "sha": "4d01930044080ffc35382363bc1a0a55595258d8",
+          "lastSyncedAt": "2026-11-28T18:46:21.856Z"
         }
       ]
     },
