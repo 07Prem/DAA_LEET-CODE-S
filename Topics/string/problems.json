@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:45:35.095Z",
+  "updatedAt": "2026-11-28T18:46:15.358Z",
   "problems": [
     {
       "frontendId": "125",
@@ -144,6 +144,26 @@
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.cpp",
           "sha": "7b13dc9b22d238370b37b9aa341411bde76e72f4",
           "lastSyncedAt": "2026-11-28T18:38:51.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2027",
+      "title": "Minimum Moves to Convert String",
+      "slug": "minimum-moves-to-convert-string",
+      "problemName": "2027-minimum-moves-to-convert-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-convert-string/",
+      "folderPath": "2027-minimum-moves-to-convert-string/",
+      "readmePath": "2027-minimum-moves-to-convert-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2027-minimum-moves-to-convert-string.cpp",
+          "path": "2027-minimum-moves-to-convert-string/2027-minimum-moves-to-convert-string.cpp",
+          "sha": "ceaa74fdb6969ee36be0e48b513e53f0e8435889",
+          "lastSyncedAt": "2026-11-28T18:46:15.358Z"
         }
       ]
     },
