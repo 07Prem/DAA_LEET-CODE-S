@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T18:40:55.889Z",
+  "updatedAt": "2026-11-28T18:41:02.452Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.cpp",
           "sha": "f9cb5768850d59e9719987f369f143ab7fb79c1c",
           "lastSyncedAt": "2026-11-28T18:40:26.013Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0189-rotate-array.cpp",
+          "path": "0189-rotate-array/0189-rotate-array.cpp",
+          "sha": "5bbaa5715316c69d40951394648f6443355203e2",
+          "lastSyncedAt": "2026-11-28T18:41:02.452Z"
         }
       ]
     },
