@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-28T18:47:45.274Z",
+  "updatedAt": "2026-11-28T18:52:10.435Z",
   "problems": [
     {
       "frontendId": "70",
@@ -104,6 +104,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "3a82362eb15e7031a6cfde7db54b16cd0355a1aa",
           "lastSyncedAt": "2026-11-28T18:41:10.169Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0973-k-closest-points-to-origin.cpp",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
+          "sha": "ba70f895aa007ba88bb72bf48fcb1932bf1c022f",
+          "lastSyncedAt": "2026-11-28T18:52:10.435Z"
         }
       ]
     },
