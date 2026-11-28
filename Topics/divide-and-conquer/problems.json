@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-28T18:51:08.598Z",
+  "updatedAt": "2026-11-28T18:51:21.697Z",
   "problems": [
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1763-longest-nice-substring.cpp",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
+          "sha": "e9c967b0ceb17876d45a017fc1a23f6cbbe827d1",
+          "lastSyncedAt": "2026-11-28T18:51:21.697Z"
+        }
+      ]
+    },
     {
       "frontendId": "1985",
       "title": "Find the Kth Largest Integer in the Array",
