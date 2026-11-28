@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:38:51.323Z",
+  "updatedAt": "2026-11-28T18:39:35.368Z",
   "problems": [
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0392-is-subsequence.cpp",
+          "path": "0392-is-subsequence/0392-is-subsequence.cpp",
+          "sha": "43ea4b5f7221f533fb8ae735aa03153d3d9f6a5d",
+          "lastSyncedAt": "2026-11-28T18:39:35.368Z"
+        }
+      ]
+    },
     {
       "frontendId": "1668",
       "title": "Maximum Repeating Substring",
