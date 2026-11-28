@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T18:43:46.914Z",
+  "updatedAt": "2026-11-28T18:44:04.081Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp",
           "sha": "dbeda154c526bebda7762e8868d038a9fb7e25e0",
           "lastSyncedAt": "2026-11-28T18:39:28.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2656",
+      "title": "Maximum Sum With Exactly K Elements ",
+      "slug": "maximum-sum-with-exactly-k-elements",
+      "problemName": "2656-maximum-sum-with-exactly-k-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-with-exactly-k-elements/",
+      "folderPath": "2656-maximum-sum-with-exactly-k-elements/",
+      "readmePath": "2656-maximum-sum-with-exactly-k-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2656-maximum-sum-with-exactly-k-elements.cpp",
+          "path": "2656-maximum-sum-with-exactly-k-elements/2656-maximum-sum-with-exactly-k-elements.cpp",
+          "sha": "6e11714f7dfc126e828f0e0abb09f4984b73f9ac",
+          "lastSyncedAt": "2026-11-28T18:44:04.081Z"
         }
       ]
     },
