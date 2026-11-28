@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:47:45.274Z",
+  "updatedAt": "2026-11-28T18:48:26.738Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "0561-array-partition/0561-array-partition.cpp",
+          "sha": "11b005132bd48032d1c04ad3e00a737fa13e0e44",
+          "lastSyncedAt": "2026-11-28T18:48:26.738Z"
+        }
+      ]
+    },
     {
       "frontendId": "976",
       "title": "Largest Perimeter Triangle",
