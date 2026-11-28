@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:40:32.105Z",
+  "updatedAt": "2026-11-28T18:40:38.433Z",
   "problems": [
     {
       "frontendId": "125",
@@ -64,6 +64,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "43ea4b5f7221f533fb8ae735aa03153d3d9f6a5d",
           "lastSyncedAt": "2026-11-28T18:39:35.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "problemName": "0657-robot-return-to-origin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-return-to-origin/",
+      "folderPath": "0657-robot-return-to-origin/",
+      "readmePath": "0657-robot-return-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0657-robot-return-to-origin.cpp",
+          "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.cpp",
+          "sha": "5e95d6d50faad9cfe97ccbbc3f91275c42a49acc",
+          "lastSyncedAt": "2026-11-28T18:40:38.433Z"
         }
       ]
     },
