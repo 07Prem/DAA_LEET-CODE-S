@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T06:41:40.334Z",
+  "updatedAt": "2026-11-29T06:42:02.040Z",
   "problems": [
     {
       "frontendId": "455",
@@ -183,7 +183,7 @@
           "filename": "1738-find-kth-largest-xor-coordinate-value.cpp",
           "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.cpp",
           "sha": "7caf36bd46664cfb19e1f1363f31172a36e33b64",
-          "lastSyncedAt": "2026-11-28T18:51:34.719Z"
+          "lastSyncedAt": "2026-11-29T06:42:02.040Z"
         }
       ]
     },
