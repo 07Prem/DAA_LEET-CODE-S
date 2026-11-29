@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-29T06:36:06.044Z",
+  "updatedAt": "2026-11-29T06:36:12.098Z",
   "problems": [
     {
       "frontendId": "409",
@@ -823,7 +823,7 @@
           "filename": "3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "743c83f95d69ef1f7b93f28bee7bcf96dd0472e2",
-          "lastSyncedAt": "2026-11-28T18:43:20.408Z"
+          "lastSyncedAt": "2026-11-29T06:36:12.098Z"
         }
       ]
     },
