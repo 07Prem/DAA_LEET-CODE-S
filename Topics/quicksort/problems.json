@@ -5,7 +5,7 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-11-28T18:48:44.456Z",
+  "updatedAt": "2026-11-29T06:39:11.458Z",
   "problems": [
     {
       "frontendId": "455",
@@ -43,7 +43,7 @@
           "filename": "0976-largest-perimeter-triangle.cpp",
           "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
           "sha": "43a5c83fdcff39f49ba1cf62da1551517cb58bf0",
-          "lastSyncedAt": "2026-11-28T18:47:45.274Z"
+          "lastSyncedAt": "2026-11-29T06:39:11.458Z"
         }
       ]
     }
