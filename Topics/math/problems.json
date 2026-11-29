@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T06:36:54.246Z",
+  "updatedAt": "2026-11-29T06:36:59.835Z",
   "problems": [
     {
       "frontendId": "70",
@@ -383,7 +383,7 @@
           "filename": "2566-maximum-difference-by-remapping-a-digit.cpp",
           "path": "2566-maximum-difference-by-remapping-a-digit/2566-maximum-difference-by-remapping-a-digit.cpp",
           "sha": "5da485f67c5a478268b6eca351723fc350e140e7",
-          "lastSyncedAt": "2026-11-28T18:44:35.009Z"
+          "lastSyncedAt": "2026-11-29T06:36:59.835Z"
         }
       ]
     },
