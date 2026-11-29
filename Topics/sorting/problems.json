@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T06:37:28.295Z",
+  "updatedAt": "2026-11-29T06:37:46.528Z",
   "problems": [
     {
       "frontendId": "455",
@@ -263,7 +263,7 @@
           "filename": "2160-minimum-sum-of-four-digit-number-after-splitting-digits.cpp",
           "path": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/2160-minimum-sum-of-four-digit-number-after-splitting-digits.cpp",
           "sha": "615ea0d695aa527a0a8f1e3bf94df9f04f89fafa",
-          "lastSyncedAt": "2026-11-28T18:45:40.886Z"
+          "lastSyncedAt": "2026-11-29T06:37:46.528Z"
         }
       ]
     },
