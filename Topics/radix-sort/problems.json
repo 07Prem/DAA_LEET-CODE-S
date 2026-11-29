@@ -5,7 +5,7 @@
     "name": "Radix Sort",
     "tagId": "61061"
   },
-  "updatedAt": "2026-11-28T18:52:56.153Z",
+  "updatedAt": "2026-11-29T06:41:26.336Z",
   "problems": [
     {
       "frontendId": "912",
@@ -43,7 +43,7 @@
           "filename": "2343-query-kth-smallest-trimmed-number.cpp",
           "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.cpp",
           "sha": "c5e93ab8cdae8557f1d29a20d3a8d63c3338b89b",
-          "lastSyncedAt": "2026-11-28T18:50:51.017Z"
+          "lastSyncedAt": "2026-11-29T06:41:26.336Z"
         }
       ]
     }
