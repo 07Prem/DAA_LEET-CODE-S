@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T06:34:45.712Z",
+  "updatedAt": "2026-11-29T06:34:51.347Z",
   "problems": [
     {
       "frontendId": "70",
@@ -83,7 +83,7 @@
           "filename": "0326-power-of-three.cpp",
           "path": "0326-power-of-three/0326-power-of-three.cpp",
           "sha": "0b9e1e05e612775840d5e801b75cef9b03ec59dd",
-          "lastSyncedAt": "2026-11-28T18:41:20.616Z"
+          "lastSyncedAt": "2026-11-29T06:34:51.347Z"
         }
       ]
     },
