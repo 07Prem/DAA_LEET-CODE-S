@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:41:26.336Z",
+  "updatedAt": "2026-11-29T06:41:40.334Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "1985-find-the-kth-largest-integer-in-the-array.cpp",
           "path": "1985-find-the-kth-largest-integer-in-the-array/1985-find-the-kth-largest-integer-in-the-array.cpp",
           "sha": "25726c05c6bdf21ce54b92ece00b63f1b1812c13",
-          "lastSyncedAt": "2026-11-28T18:51:08.598Z"
+          "lastSyncedAt": "2026-11-29T06:41:40.334Z"
         }
       ]
     },
