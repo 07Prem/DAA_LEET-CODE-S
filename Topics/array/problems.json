@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:43:39.556Z",
+  "updatedAt": "2026-11-29T06:44:04.257Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0347-top-k-frequent-elements.cpp",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
           "sha": "bf3bc36fd7f773d2423bfc9ee31c5015f0035cde",
-          "lastSyncedAt": "2026-11-28T18:54:36.855Z"
+          "lastSyncedAt": "2026-11-29T06:44:04.257Z"
         }
       ]
     },
