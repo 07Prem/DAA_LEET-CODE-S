@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T06:38:38.915Z",
+  "updatedAt": "2026-11-29T06:39:05.571Z",
   "problems": [
     {
       "frontendId": "455",
@@ -123,7 +123,7 @@
           "filename": "1005-maximize-sum-of-array-after-k-negations.cpp",
           "path": "1005-maximize-sum-of-array-after-k-negations/1005-maximize-sum-of-array-after-k-negations.cpp",
           "sha": "31e9b572524fd7b23f85dc50ca2738e659ef2189",
-          "lastSyncedAt": "2026-11-28T18:47:37.043Z"
+          "lastSyncedAt": "2026-11-29T06:39:05.571Z"
         }
       ]
     },
