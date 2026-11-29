@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:42:59.287Z",
+  "updatedAt": "2026-11-29T06:43:14.091Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
           "path": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
           "sha": "a8bdb2021b5c9c091c2ef9876dfcb0a08feebc9a",
-          "lastSyncedAt": "2026-11-28T18:53:18.384Z"
+          "lastSyncedAt": "2026-11-29T06:43:14.091Z"
         }
       ]
     },
