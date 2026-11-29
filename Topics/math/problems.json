@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T06:36:49.771Z",
+  "updatedAt": "2026-11-29T06:36:54.246Z",
   "problems": [
     {
       "frontendId": "70",
@@ -403,7 +403,7 @@
           "filename": "2578-split-with-minimum-sum.cpp",
           "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.cpp",
           "sha": "344b15ee0ccbbd832b85acd94473fdb7cb6bc111",
-          "lastSyncedAt": "2026-11-28T18:44:27.718Z"
+          "lastSyncedAt": "2026-11-29T06:36:54.246Z"
         }
       ]
     },
