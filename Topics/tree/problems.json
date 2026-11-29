@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-11-29T06:43:23.065Z",
+  "updatedAt": "2026-11-29T06:43:35.911Z",
   "problems": [
     {
       "frontendId": "427",
@@ -43,7 +43,7 @@
           "filename": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees.cpp",
           "path": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/0558-logical-or-of-two-binary-grids-represented-as-quad-trees.cpp",
           "sha": "f72cbd9042e3b9b0cbb6f67c7e7313867c789209",
-          "lastSyncedAt": "2026-11-28T18:53:52.094Z"
+          "lastSyncedAt": "2026-11-29T06:43:35.911Z"
         }
       ]
     },
