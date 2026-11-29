@@ -5,7 +5,7 @@
     "name": "Euler's Theorem",
     "tagId": "122047"
   },
-  "updatedAt": "2026-11-28T18:54:22.461Z",
+  "updatedAt": "2026-11-29T06:43:55.990Z",
   "problems": [
     {
       "frontendId": "372",
@@ -23,7 +23,7 @@
           "filename": "0372-super-pow.cpp",
           "path": "0372-super-pow/0372-super-pow.cpp",
           "sha": "a14c9285d2ff97e4683b92037ee2384c9dbcf452",
-          "lastSyncedAt": "2026-11-28T18:54:22.461Z"
+          "lastSyncedAt": "2026-11-29T06:43:55.990Z"
         }
       ]
     }
