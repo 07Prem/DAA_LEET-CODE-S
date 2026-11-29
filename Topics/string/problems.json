@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T06:40:19.186Z",
+  "updatedAt": "2026-11-29T06:40:24.927Z",
   "problems": [
     {
       "frontendId": "14",
@@ -563,7 +563,7 @@
           "filename": "3302-find-the-lexicographically-smallest-valid-sequence.cpp",
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.cpp",
           "sha": "525f4fb6894cfe07da2d34a6fa634a373f00e29b",
-          "lastSyncedAt": "2026-11-28T18:49:28.322Z"
+          "lastSyncedAt": "2026-11-29T06:40:24.927Z"
         }
       ]
     },
