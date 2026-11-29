@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-11-29T06:43:14.091Z",
+  "updatedAt": "2026-11-29T06:43:23.065Z",
   "problems": [
     {
       "frontendId": "427",
@@ -63,7 +63,7 @@
           "filename": "0654-maximum-binary-tree.cpp",
           "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.cpp",
           "sha": "898026fe846ec5de7cae0c5b37feb52cbc474c31",
-          "lastSyncedAt": "2026-11-28T18:53:32.932Z"
+          "lastSyncedAt": "2026-11-29T06:43:23.065Z"
         }
       ]
     },
