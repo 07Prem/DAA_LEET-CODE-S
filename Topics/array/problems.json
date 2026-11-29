@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:39:11.458Z",
+  "updatedAt": "2026-11-29T06:39:23.173Z",
   "problems": [
     {
       "frontendId": "1",
@@ -463,7 +463,7 @@
           "filename": "0942-di-string-match.cpp",
           "path": "0942-di-string-match/0942-di-string-match.cpp",
           "sha": "262070a02f78ab91ccce69ec5611a33f9ca6871d",
-          "lastSyncedAt": "2026-11-28T18:48:02.214Z"
+          "lastSyncedAt": "2026-11-29T06:39:23.173Z"
         }
       ]
     },
