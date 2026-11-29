@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-11-29T06:35:14.903Z",
+  "updatedAt": "2026-11-29T06:37:36.671Z",
   "problems": [
     {
       "frontendId": "2259",
@@ -23,7 +23,7 @@
           "filename": "2259-remove-digit-from-number-to-maximize-result.cpp",
           "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.cpp",
           "sha": "6c8b83548cb8f1142770c1cac12cd58ad57e9968",
-          "lastSyncedAt": "2026-11-28T18:45:26.506Z"
+          "lastSyncedAt": "2026-11-29T06:37:36.671Z"
         }
       ]
     },
