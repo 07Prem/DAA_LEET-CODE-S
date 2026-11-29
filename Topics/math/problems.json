@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T06:35:01.627Z",
+  "updatedAt": "2026-11-29T06:35:06.270Z",
   "problems": [
     {
       "frontendId": "70",
@@ -283,7 +283,7 @@
           "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "sha": "bfa38addb1cd38aa04e2c78a1d19efbea3d137fe",
-          "lastSyncedAt": "2026-11-28T18:41:46.303Z"
+          "lastSyncedAt": "2026-11-29T06:35:06.270Z"
         }
       ]
     },
