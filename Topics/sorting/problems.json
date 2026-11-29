@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T06:37:46.528Z",
+  "updatedAt": "2026-11-29T06:37:52.757Z",
   "problems": [
     {
       "frontendId": "455",
@@ -243,7 +243,7 @@
           "filename": "2144-minimum-cost-of-buying-candies-with-discount.cpp",
           "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.cpp",
           "sha": "2aaf39f8b80d283d016135356f3a2814b993e83d",
-          "lastSyncedAt": "2026-11-28T18:45:48.263Z"
+          "lastSyncedAt": "2026-11-29T06:37:52.757Z"
         }
       ]
     },
