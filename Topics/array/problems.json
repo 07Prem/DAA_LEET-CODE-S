@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:36:06.044Z",
+  "updatedAt": "2026-11-29T06:36:18.239Z",
   "problems": [
     {
       "frontendId": "1",
@@ -883,7 +883,7 @@
           "filename": "2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
           "sha": "ce3c061f19360a91d8169e3453fe21d980369031",
-          "lastSyncedAt": "2026-11-28T18:43:29.016Z"
+          "lastSyncedAt": "2026-11-29T06:36:18.239Z"
         }
       ]
     },
