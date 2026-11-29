@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T06:36:45.891Z",
+  "updatedAt": "2026-11-29T06:36:49.771Z",
   "problems": [
     {
       "frontendId": "70",
@@ -423,7 +423,7 @@
           "filename": "2591-distribute-money-to-maximum-children.cpp",
           "path": "2591-distribute-money-to-maximum-children/2591-distribute-money-to-maximum-children.cpp",
           "sha": "957e79dd478e8540864fcbbf58cc6b29b526f7ac",
-          "lastSyncedAt": "2026-11-28T18:44:21.304Z"
+          "lastSyncedAt": "2026-11-29T06:36:49.771Z"
         }
       ]
     },
