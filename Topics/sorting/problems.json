@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T18:52:56.153Z",
+  "updatedAt": "2026-11-29T06:35:14.903Z",
   "problems": [
     {
       "frontendId": "455",
@@ -483,7 +483,7 @@
           "filename": "3745-maximize-expression-of-three-elements.cpp",
           "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.cpp",
           "sha": "645d20bf2292073c5a353960a3beea839931fcc8",
-          "lastSyncedAt": "2026-11-28T18:42:00.571Z"
+          "lastSyncedAt": "2026-11-29T06:35:14.903Z"
         }
       ]
     },
