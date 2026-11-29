@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T06:39:11.458Z",
+  "updatedAt": "2026-11-29T06:39:41.403Z",
   "problems": [
     {
       "frontendId": "455",
@@ -43,7 +43,7 @@
           "filename": "0561-array-partition.cpp",
           "path": "0561-array-partition/0561-array-partition.cpp",
           "sha": "11b005132bd48032d1c04ad3e00a737fa13e0e44",
-          "lastSyncedAt": "2026-11-28T18:48:26.738Z"
+          "lastSyncedAt": "2026-11-29T06:39:41.403Z"
         }
       ]
     },
