@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T18:52:41.188Z",
+  "updatedAt": "2026-11-29T06:33:08.130Z",
   "problems": [
     {
       "frontendId": "70",
@@ -283,7 +283,7 @@
           "filename": "3954-sum-of-compatible-numbers-in-range-i.cpp",
           "path": "3954-sum-of-compatible-numbers-in-range-i/3954-sum-of-compatible-numbers-in-range-i.cpp",
           "sha": "3ecfc82f953e8e7c83ea9e00e12e6c8fdfaab762",
-          "lastSyncedAt": "2026-11-28T18:38:38.530Z"
+          "lastSyncedAt": "2026-11-29T06:33:08.130Z"
         }
       ]
     }
