@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T06:34:54.783Z",
+  "updatedAt": "2026-11-29T06:47:02.631Z",
   "problems": [
     {
       "frontendId": "231",
@@ -64,6 +64,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "3a82362eb15e7031a6cfde7db54b16cd0355a1aa",
           "lastSyncedAt": "2026-11-29T06:34:45.712Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0509-fibonacci-number.cpp",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
+          "sha": "c0b098c042178ab17fadf7c3279f8b3d884ae97c",
+          "lastSyncedAt": "2026-11-29T06:47:02.631Z"
         }
       ]
     }
