@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T06:50:10.927Z",
+  "updatedAt": "2026-11-29T06:50:15.480Z",
   "problems": [
     {
       "frontendId": "231",
@@ -23,7 +23,7 @@
           "filename": "0231-power-of-two.cpp",
           "path": "0231-power-of-two/0231-power-of-two.cpp",
           "sha": "729b333d8bd28425856381693138c674b457ae41",
-          "lastSyncedAt": "2026-11-29T06:34:54.783Z"
+          "lastSyncedAt": "2026-11-29T06:50:15.480Z"
         }
       ]
     },
