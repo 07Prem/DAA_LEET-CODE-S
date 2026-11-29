@@ -5,7 +5,7 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-11-29T06:42:02.040Z",
+  "updatedAt": "2026-11-29T06:42:27.846Z",
   "problems": [
     {
       "frontendId": "973",
@@ -23,7 +23,7 @@
           "filename": "0973-k-closest-points-to-origin.cpp",
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
           "sha": "ba70f895aa007ba88bb72bf48fcb1932bf1c022f",
-          "lastSyncedAt": "2026-11-28T18:52:10.435Z"
+          "lastSyncedAt": "2026-11-29T06:42:27.846Z"
         }
       ]
     },
