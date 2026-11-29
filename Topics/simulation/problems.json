@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-29T06:34:26.598Z",
+  "updatedAt": "2026-11-29T06:37:16.398Z",
   "problems": [
     {
       "frontendId": "657",
@@ -43,7 +43,7 @@
           "filename": "2357-make-array-zero-by-subtracting-equal-amounts.cpp",
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.cpp",
           "sha": "7c919597a35ae70136e98918c6242c3e36b900f2",
-          "lastSyncedAt": "2026-11-28T18:45:00.449Z"
+          "lastSyncedAt": "2026-11-29T06:37:16.398Z"
         }
       ]
     },
