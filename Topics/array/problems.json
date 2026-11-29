@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T06:49:57.126Z",
+  "updatedAt": "2026-11-29T06:50:35.395Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1263,7 +1263,7 @@
           "filename": "3745-maximize-expression-of-three-elements.cpp",
           "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.cpp",
           "sha": "645d20bf2292073c5a353960a3beea839931fcc8",
-          "lastSyncedAt": "2026-11-29T06:35:14.903Z"
+          "lastSyncedAt": "2026-11-29T06:50:35.395Z"
         }
       ]
     },
