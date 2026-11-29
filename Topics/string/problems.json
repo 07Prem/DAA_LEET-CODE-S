@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T06:33:17.600Z",
+  "updatedAt": "2026-11-29T06:33:46.957Z",
   "problems": [
     {
       "frontendId": "14",
@@ -83,7 +83,7 @@
           "filename": "0392-is-subsequence.cpp",
           "path": "0392-is-subsequence/0392-is-subsequence.cpp",
           "sha": "43ea4b5f7221f533fb8ae735aa03153d3d9f6a5d",
-          "lastSyncedAt": "2026-11-28T18:39:35.368Z"
+          "lastSyncedAt": "2026-11-29T06:33:46.957Z"
         }
       ]
     },
