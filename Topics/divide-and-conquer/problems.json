@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T06:42:27.846Z",
+  "updatedAt": "2026-11-29T06:42:43.352Z",
   "problems": [
     {
       "frontendId": "347",
@@ -203,7 +203,7 @@
           "filename": "0932-beautiful-array.cpp",
           "path": "0932-beautiful-array/0932-beautiful-array.cpp",
           "sha": "431bf7e3403587e3ea7c4d5ae36d9178b19ba5c2",
-          "lastSyncedAt": "2026-11-28T18:52:32.034Z"
+          "lastSyncedAt": "2026-11-29T06:42:43.352Z"
         }
       ]
     },
