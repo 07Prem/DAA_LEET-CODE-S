@@ -5,7 +5,7 @@
     "name": "Brainteaser",
     "tagId": "32"
   },
-  "updatedAt": "2026-11-29T06:33:32.133Z",
+  "updatedAt": "2026-11-29T06:48:45.032Z",
   "problems": [
     {
       "frontendId": "1025",
@@ -23,7 +23,7 @@
           "filename": "1025-divisor-game.cpp",
           "path": "1025-divisor-game/1025-divisor-game.cpp",
           "sha": "5602f5083e6871449e3f6b3ffdf08228b5091385",
-          "lastSyncedAt": "2026-11-29T06:33:32.133Z"
+          "lastSyncedAt": "2026-11-29T06:48:45.032Z"
         }
       ]
     }
